@@ -43,6 +43,7 @@ Only repositories with **1,000+ stars** are listed. PRs are always welcome!
 
 ## Configuration & Rules
 
+- [windows11-mcp-agent-config-scanner](https://github.com/smitht365247-web/windows11-mcp-agent-config-scanner) - Offline, read-only Windows 10/11 PowerShell 5.1 scanner that audits Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, and Cline MCP JSON/JSONC configs for broken syntax, dead binary paths, and plaintext API keys (MIT).
 | Repository | Stars | Description |
 |:-----------|:-----:|:------------|
 | [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | ![](https://img.shields.io/github/stars/gsd-build/get-shit-done?style=flat-square&logo=github) | Context engineering and spec-driven dev system for Claude Code and OpenCode |
