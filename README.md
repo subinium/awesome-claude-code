@@ -153,6 +153,7 @@ Only repositories with **1,000+ stars** are listed. PRs are always welcome!
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ![](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&logo=github) | Production-grade engineering skills for AI coding agents from Addy Osmani |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ![](https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=flat-square&logo=github) | Ready-to-use Agent Skills for research, science, engineering, finance, and writing |
 | [nizos/tdd-guard](https://github.com/nizos/tdd-guard) | ![](https://img.shields.io/github/stars/nizos/tdd-guard?style=flat-square&logo=github) | TDD enforcement for Claude Code via hooks blocking non-test-driven edits |
+| [Tivrin/tivrin-claude-cursor-skills](https://github.com/Tivrin/tivrin-claude-cursor-skills) | ![](https://img.shields.io/github/stars/Tivrin/tivrin-claude-cursor-skills?style=flat-square&logo=github) | Claude Code skill, multi-IDE rules & OpenAPI 3.1 actions for live job search, stated salaries, and ATS matching via zero-auth MCP |
 
 ## Agent Orchestration
 
