@@ -153,6 +153,7 @@ Only repositories with **1,000+ stars** are listed. PRs are always welcome!
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ![](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&logo=github) | Production-grade engineering skills for AI coding agents from Addy Osmani |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ![](https://img.shields.io/github/stars/K-Dense-AI/scientific-agent-skills?style=flat-square&logo=github) | Ready-to-use Agent Skills for research, science, engineering, finance, and writing |
 | [nizos/tdd-guard](https://github.com/nizos/tdd-guard) | ![](https://img.shields.io/github/stars/nizos/tdd-guard?style=flat-square&logo=github) | TDD enforcement for Claude Code via hooks blocking non-test-driven edits |
+| [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) | ![](https://img.shields.io/github/stars/FlicLabs/mcpmails-mcp?style=flat-square&logo=github) | 3 Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`), Claude Code plugin manifest, and Streamable HTTP MCP (`https://mcpmails.com/mcp`) for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and managed email |
 
 ## Agent Orchestration
 
