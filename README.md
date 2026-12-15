@@ -389,6 +389,8 @@ MCP servers extend Claude Code with external tools and data. Configure via `clau
 | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | ![](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&logo=github) | Persistent memory for coding agents with SQLite + FTS5, MCP server, HTTP, CLI, TUI |
 
 ---
+- [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Single ~8 MB Rust MCP server for signed-in Chrome browser automation, desktop GUI control, persistent PTY shells, and filesystem tools (Win/Linux/macOS).
+
 
 ## Contributing
 
