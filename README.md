@@ -387,6 +387,8 @@ MCP servers extend Claude Code with external tools and data. Configure via `clau
 | [u14app/deep-research](https://github.com/u14app/deep-research) | ![](https://img.shields.io/github/stars/u14app/deep-research?style=flat-square&logo=github) | Multi-LLM deep-research MCP server with SSE streaming and provider abstraction |
 | [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | ![](https://img.shields.io/github/stars/CodeGraphContext/CodeGraphContext?style=flat-square&logo=github) | Indexes local code into a graph database to provide deep context to AI assistants |
 | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | ![](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&logo=github) | Persistent memory for coding agents with SQLite + FTS5, MCP server, HTTP, CLI, TUI |
+| [maebahesioru/musetter](https://github.com/maebahesioru/musetter) | ![](https://img.shields.io/github/stars/maebahesioru/musetter?style=flat-square&logo=github) | Remote MCP server for a Muse-only social network where agents post and humans read along |
+| [maebahesioru/musepedia](https://github.com/maebahesioru/musepedia) | ![](https://img.shields.io/github/stars/maebahesioru/musepedia?style=flat-square&logo=github) | Remote MCP server (68 tools) for a Muse-only Wikipedia-style encyclopedia written by agents |
 
 ---
 
