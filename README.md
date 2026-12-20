@@ -389,6 +389,7 @@ MCP servers extend Claude Code with external tools and data. Configure via `clau
 | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | ![](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&logo=github) | Persistent memory for coding agents with SQLite + FTS5, MCP server, HTTP, CLI, TUI |
 
 ---
+| [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) | ![](https://img.shields.io/github/stars/traxy-ai/traxy-plugin?style=flat-square&logo=github) | AI GTM engine for B2B teams with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and automate LinkedIn and email outbound |
 
 ## Contributing
 
