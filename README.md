@@ -387,9 +387,9 @@ MCP servers extend Claude Code with external tools and data. Configure via `clau
 | [u14app/deep-research](https://github.com/u14app/deep-research) | ![](https://img.shields.io/github/stars/u14app/deep-research?style=flat-square&logo=github) | Multi-LLM deep-research MCP server with SSE streaming and provider abstraction |
 | [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | ![](https://img.shields.io/github/stars/CodeGraphContext/CodeGraphContext?style=flat-square&logo=github) | Indexes local code into a graph database to provide deep context to AI assistants |
 | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | ![](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&logo=github) | Persistent memory for coding agents with SQLite + FTS5, MCP server, HTTP, CLI, TUI |
+| [Learnmore-smart/supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | ![](https://img.shields.io/github/stars/Learnmore-smart/supaseo-mcp?style=flat-square) | Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`): checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud GEO tools |
 
 ---
-
 ## Contributing
 
 Found a missing repo? Open an issue or submit a PR! Only repositories with **1,000+ stars** are listed.
