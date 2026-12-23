@@ -227,6 +227,7 @@ Only repositories with **1,000+ stars** are listed. PRs are always welcome!
 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | ![](https://img.shields.io/github/stars/manaflow-ai/cmux?style=flat-square&logo=github) | Ghostty-based macOS terminal with tabs and notifications for AI coding agents |
 | [cline/cline](https://github.com/cline/cline) | ![](https://img.shields.io/github/stars/cline/cline?style=flat-square&logo=github) | Autonomous coding agent VS Code extension with file edits, command execution, and browser use |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | ![](https://img.shields.io/github/stars/Kilo-Org/kilocode?style=flat-square&logo=github) | All-in-one agentic engineering VS Code extension forked from Cline + Roo Code |
+| [claude-kk](https://claude.kk666.best) | - | Desktop client by CLAUDECLUB that sets up the Claude Code environment in one click — install, sign in, and start coding without manual proxy, environment, or login configuration. |
 
 ## Monitoring & Analytics
 
