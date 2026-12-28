@@ -387,9 +387,9 @@ MCP servers extend Claude Code with external tools and data. Configure via `clau
 | [u14app/deep-research](https://github.com/u14app/deep-research) | ![](https://img.shields.io/github/stars/u14app/deep-research?style=flat-square&logo=github) | Multi-LLM deep-research MCP server with SSE streaming and provider abstraction |
 | [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | ![](https://img.shields.io/github/stars/CodeGraphContext/CodeGraphContext?style=flat-square&logo=github) | Indexes local code into a graph database to provide deep context to AI assistants |
 | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | ![](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&logo=github) | Persistent memory for coding agents with SQLite + FTS5, MCP server, HTTP, CLI, TUI |
+| [tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | ![](https://img.shields.io/github/stars/tonyzedginidze/svgdiagram?style=flat-square&logo=github) | Open-source MCP server (`npx svgdiagram-ai mcp`) and Agent Skill for generating editable SVG diagrams from 1,073 templates in 15 languages |
 
 ---
-
 ## Contributing
 
 Found a missing repo? Open an issue or submit a PR! Only repositories with **1,000+ stars** are listed.
