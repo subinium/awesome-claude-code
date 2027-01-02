@@ -265,6 +265,7 @@ Only repositories with **1,000+ stars** are listed. PRs are always welcome!
 |:-----------|:-----:|:------------|
 | [1rgs/claude-code-proxy](https://github.com/1rgs/claude-code-proxy) | ![](https://img.shields.io/github/stars/1rgs/claude-code-proxy?style=flat-square&logo=github) | Run Claude Code on OpenAI models |
 | [fuergaosi233/claude-code-proxy](https://github.com/fuergaosi233/claude-code-proxy) | ![](https://img.shields.io/github/stars/fuergaosi233/claude-code-proxy?style=flat-square&logo=github) | Claude Code to OpenAI API Proxy |
+| [Jarbird](https://jarbird.com) | ![](https://img.shields.io/github/stars/jarbirdops/jarbird-examples?style=flat-square&logo=github) | OpenRouter-compatible API for Claude and GPT at lower cost |
 | [steipete/claude-code-mcp](https://github.com/steipete/claude-code-mcp) | ![](https://img.shields.io/github/stars/steipete/claude-code-mcp?style=flat-square&logo=github) | Claude Code as one-shot MCP server (agent-in-agent) |
 | [Piebald-AI/tweakcc](https://github.com/Piebald-AI/tweakcc) | ![](https://img.shields.io/github/stars/Piebald-AI/tweakcc?style=flat-square&logo=github) | Customize system prompts, toolsets, themes for Claude Code |
 | [badrisnarayanan/antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) | ![](https://img.shields.io/github/stars/badrisnarayanan/antigravity-claude-proxy?style=flat-square&logo=github) | Proxy exposing Antigravity-provided Claude/Gemini models for Claude Code and OpenClaw |
